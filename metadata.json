@@ -1,0 +1,9 @@
+{
+  "name": "Cursor Crosshair",
+  "description": "Full screen crosshair overlay for accessibility",
+  "uuid": "cursor-crosshair@MSK-Bridge",
+  "shell-version": [ "46", "47" ],
+  "url": "https://github.com/example/cursor-crosshair",
+  "version": 1,
+  "settings-schema": "org.gnome.shell.extensions.cursor-crosshair"
+}

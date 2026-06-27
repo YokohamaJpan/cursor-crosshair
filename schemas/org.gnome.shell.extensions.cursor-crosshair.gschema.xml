@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="cursor-crosshair">
+  <schema id="org.gnome.shell.extensions.cursor-crosshair" path="/org/gnome/shell/extensions/cursor-crosshair/">
+    <key name="crosshair-color" type="s">
+      <default>'#FFFF00'</default>
+      <summary>Color</summary>
+    </key>
+    <key name="crosshair-thickness" type="i">
+      <default>3</default>
+      <summary>Thickness</summary>
+    </key>
+    <key name="update-fps" type="i">
+      <default>25</default>
+      <summary>Update Frequency (FPS)</summary>
+    </key>
+    <key name="crosshair-size" type="i">
+      <default>10000</default>
+      <summary>Size (Deprecated)</summary>
+    </key>
+  </schema>
+</schemalist>
